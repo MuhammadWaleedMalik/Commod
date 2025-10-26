@@ -1,0 +1,80 @@
+{
+  "hero": {
+    "title": "Choose Your API Plan",
+    "subtitle": "Select a pricing plan through {website.name} to integrate our APIs and boost your platform with powerful data and automation."
+  },
+  "pricing": {
+    "title": "API Pricing Plans",
+    "description": "Explore our flexible API pricing plans on {website.name}.\nChoose a plan that suits your business scale.\nReceive instant email confirmations upon subscription.\nStart building smarter applications today.",
+    "plans": [
+      {
+        "id": 1,
+        "name": "Basic API Plan",
+        "price": "$29/month",
+        "features": [
+          "Up to 10,000 API requests/month",
+          "Standard API access",
+          "Email Support",
+          "Basic Analytics"
+        ],
+        "buttonText": "Select Basic API Plan"
+      },
+      {
+        "id": 2,
+        "name": "Pro API Plan",
+        "price": "$99/month",
+        "features": [
+          "Up to 100,000 API requests/month",
+          "Priority API Access",
+          "Advanced Analytics Dashboard",
+          "24/7 Email + Chat Support"
+        ],
+        "buttonText": "Select Pro API Plan"
+      },
+      {
+        "id": 3,
+        "name": "Premium API Plan",
+        "price": "$199/month",
+        "features": [
+          "Unlimited API Requests",
+          "Dedicated Endpoint Access",
+          "Custom Integrations",
+          "Premium Support + Account Manager"
+        ],
+        "buttonText": "Select Premium API Plan"
+      }
+    ],
+    "form": {
+      "title": "Subscribe to an API Plan",
+      "subtitle": "Complete the form below to subscribe to a plan through {website.name}. You'll receive an email confirmation upon activation.",
+      "fields": {
+        "companyName": "Company Name",
+        "plan": "API Pricing Plan",
+        "submit": "Subscribe Now"
+      }
+    }
+  },
+  "benefits": {
+    "title": "Why Choose {website.name} APIs?",
+    "items": [
+      {
+        "id": 1,
+        "title": "Secure API Access",
+        "description": "Connect safely using {website.name}'s encrypted API endpoints.\nAll communications are protected.\nYour data remains confidential.",
+        "icon": "shield"
+      },
+      {
+        "id": 2,
+        "title": "Scalable Performance",
+        "description": "Our APIs are built for speed and scalability.\nHandle high traffic efficiently.\nGrow without limitations using {website.name}.",
+        "icon": "rocket"
+      },
+      {
+        "id": 3,
+        "title": "Developer-Friendly Integration",
+        "description": "Easily integrate our APIs in just a few lines of code.\nAccess real-time data.\nEnhance your apps instantly with {website.name}.",
+        "icon": "code"
+      }
+    ]
+  }
+}

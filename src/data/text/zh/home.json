@@ -1,0 +1,35 @@
+{
+  "page1": {
+    "title": "高级域名可用",
+    "subtitle": "立即获取您的高级域名",
+    "description": "拥有此高级域名，建立您的品牌标识。非常适合希望建立强大在线形象的企业。",
+    "cta1": {
+      "text": "立即购买",
+      "to": "/buy-now"
+    },
+    "cta2": {
+      "text": "了解更多",
+      "to": "/domain-info"
+    }
+  },
+  "page2": {
+    "title": "为什么选择高级域名",
+    "features": [
+      {
+        "icon": "shield",
+        "title": "验证与安全",
+        "description": "完全验证的域名，具有安全转移流程和所有权保护。"
+      },
+      {
+        "icon": "rocket",
+        "title": "即时设置",
+        "description": "快速域名转移和设置，提供24/7支持。"
+      },
+      {
+        "icon": "headset",
+        "title": "高级支持",
+        "description": "专门的支持团队协助域名转移和设置过程。"
+      }
+    ]
+  }
+}

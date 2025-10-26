@@ -1,0 +1,35 @@
+{
+  "page1": {
+    "title": "Premium Domain Available",
+    "subtitle": "Secure Your Premium Domain Name Today",
+    "description": "Own this premium domain name and establish your brand identity. Perfect for businesses looking to make a strong online presence.",
+    "cta1": {
+      "text": "Buy Now",
+      "to": "/buy-now"
+    },
+    "cta2": {
+      "text": "Learn More",
+      "to": "/domain-info"
+    }
+  },
+  "page2": {
+    "title": "Why Choose Premium Domains",
+    "features": [
+      {
+        "icon": "shield",
+        "title": "Verified & Secure",
+        "description": "Fully verified domain with secure transfer process and ownership protection."
+      },
+      {
+        "icon": "rocket",
+        "title": "Instant Setup",
+        "description": "Quick domain transfer and setup with 24/7 support to get you started immediately."
+      },
+      {
+        "icon": "headset",
+        "title": "Premium Support",
+        "description": "Dedicated support team to assist with domain transfer and setup process."
+      }
+    ]
+  }
+}

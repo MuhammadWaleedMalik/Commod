@@ -1,0 +1,35 @@
+{
+  "page1": {
+    "title": "Dominio Premium Disponible",
+    "subtitle": "Asegura tu nombre de dominio premium hoy",
+    "description": "Posee este nombre de dominio premium y establece la identidad de tu marca. Perfecto para empresas que buscan una fuerte presencia en línea.",
+    "cta1": {
+      "text": "Comprar Ahora",
+      "to": "/buy-now"
+    },
+    "cta2": {
+      "text": "Aprender Más",
+      "to": "/domain-info"
+    }
+  },
+  "page2": {
+    "title": "Por Qué Elegir Dominios Premium",
+    "features": [
+      {
+        "icon": "shield",
+        "title": "Verificado y Seguro",
+        "description": "Dominio completamente verificado con un proceso de transferencia seguro y protección de propiedad."
+      },
+      {
+        "icon": "rocket",
+        "title": "Configuración Instantánea",
+        "description": "Transferencia y configuración rápida del dominio con soporte 24/7 para comenzar de inmediato."
+      },
+      {
+        "icon": "headset",
+        "title": "Soporte Premium",
+        "description": "Equipo de soporte dedicado para ayudar con la transferencia y configuración del dominio."
+      }
+    ]
+  }
+}

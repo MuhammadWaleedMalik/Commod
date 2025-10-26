@@ -1,0 +1,80 @@
+{
+  "hero": {
+    "title": "Elige Tu Plan de API",
+    "subtitle": "Selecciona un plan de precios a través de {website.name} para integrar nuestras API y potenciar tu plataforma con datos y automatización avanzada."
+  },
+  "pricing": {
+    "title": "Planes de Precios de API",
+    "description": "Explora nuestros planes de precios flexibles en {website.name}.\nElige un plan que se adapte a la escala de tu negocio.\nRecibe confirmaciones por correo electrónico al suscribirte.\nComienza a crear aplicaciones inteligentes hoy.",
+    "plans": [
+      {
+        "id": 1,
+        "name": "Plan API Básico",
+        "price": "$29/mes",
+        "features": [
+          "Hasta 10,000 solicitudes API/mes",
+          "Acceso API estándar",
+          "Soporte por correo electrónico",
+          "Análisis básico"
+        ],
+        "buttonText": "Seleccionar Plan Básico"
+      },
+      {
+        "id": 2,
+        "name": "Plan API Pro",
+        "price": "$99/mes",
+        "features": [
+          "Hasta 100,000 solicitudes API/mes",
+          "Acceso prioritario a la API",
+          "Panel de análisis avanzado",
+          "Soporte 24/7 por correo y chat"
+        ],
+        "buttonText": "Seleccionar Plan Pro"
+      },
+      {
+        "id": 3,
+        "name": "Plan API Premium",
+        "price": "$199/mes",
+        "features": [
+          "Solicitudes API ilimitadas",
+          "Acceso a endpoints dedicados",
+          "Integraciones personalizadas",
+          "Soporte premium + gestor de cuentas"
+        ],
+        "buttonText": "Seleccionar Plan Premium"
+      }
+    ],
+    "form": {
+      "title": "Suscríbete a un Plan API",
+      "subtitle": "Completa el formulario a continuación para suscribirte a un plan a través de {website.name}. Recibirás una confirmación por correo electrónico al activarse.",
+      "fields": {
+        "companyName": "Nombre de la Empresa",
+        "plan": "Plan de Precios API",
+        "submit": "Suscribirse Ahora"
+      }
+    }
+  },
+  "benefits": {
+    "title": "¿Por Qué Elegir las API de {website.name}?",
+    "items": [
+      {
+        "id": 1,
+        "title": "Acceso API Seguro",
+        "description": "Conéctate de forma segura usando los endpoints cifrados de {website.name}.\nTodas las comunicaciones están protegidas.\nTus datos permanecen confidenciales.",
+        "icon": "shield"
+      },
+      {
+        "id": 2,
+        "title": "Rendimiento Escalable",
+        "description": "Nuestras API están diseñadas para la velocidad y la escalabilidad.\nManeja alto tráfico de manera eficiente.\nCrece sin límites con {website.name}.",
+        "icon": "rocket"
+      },
+      {
+        "id": 3,
+        "title": "Integración Amigable para Desarrolladores",
+        "description": "Integra fácilmente nuestras API con solo unas líneas de código.\nAccede a datos en tiempo real.\nMejora tus aplicaciones al instante con {website.name}.",
+        "icon": "code"
+      }
+    ]
+  }
+}

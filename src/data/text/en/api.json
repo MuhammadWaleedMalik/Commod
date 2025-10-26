@@ -1,0 +1,46 @@
+{
+  "title": "API Developer Portal",
+  "subtitle": "Build, test, and manage your API integrations",
+  "tabs": {
+    "overview": "Overview",
+    "documentation": "Documentation",
+    "testing": "Testing",
+    "monitoring": "Monitoring",
+    "settings": "Settings"
+  },
+  "stats": {
+    "callsToday": "API Calls Today",
+    "successRate": "Success Rate",
+    "uptime": "Uptime",
+    "responseTime": "Avg Response Time",
+    "activeUsers": "Active Users",
+    "dataPoints": "Data Points"
+  },
+  "apis": [],
+  "testing": {
+    "title": "Test API Endpoint",
+    "tryButton": "Send Request",
+    "clearButton": "Clear",
+    "response": "Response",
+    "loading": "Testing...",
+    "parameters": "Parameters",
+    "headers": "Headers",
+    "body": "Request Body"
+  },
+  "quickActions": {
+    "documentation": "Docs",
+    "settings": "Settings",
+    "history": "History",
+    "examples": "Examples",
+    "support": "Support",
+    "status": "Status"
+  },
+  "apiKey": {
+    "title": "API Key Management",
+    "description": "Use this key to authenticate your API requests. Keep it secure and never share it publicly.",
+    "regenerate": "Regenerate",
+    "show": "Show Key",
+    "hide": "Hide Key",
+    "copied": "Copied!"
+  }
+}

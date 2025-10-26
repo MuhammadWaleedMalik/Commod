@@ -1,0 +1,84 @@
+{
+  "lastUpdated": "Last Updated: October 15, 2025",
+  "sections": [
+    {
+      "title": "1. Introduction",
+      "content": "Welcome to our API Developer Portal. Our platform provides APIs to enhance giving and engagement for churches, ministries, and organizations. These API Terms outline the conditions for accessing and using our API services. We may update these terms periodically, and the latest version will be available on our website. Continued use of the API constitutes acceptance of the revised terms."
+    },
+    {
+      "title": "2. Our API Services",
+      "content": "Our API services enable developers to integrate with our platform for enhanced functionality. Available APIs include:\n\n- Accounts: Manage user and organization accounts.\n- Emails: Handle email notifications and communications.\n- Organization Owners: Manage details of organization administrators.\n- Organizations: Access and update organization data.\n- Payment Categories: Organize donation and payment types.\n- Transactions: Process and retrieve transaction details.\n\nWe reserve the right to modify, enhance, or discontinue API endpoints or features at our discretion."
+    },
+    {
+      "title": "3. General Terms",
+      "subsections": [
+        {
+          "title": "3.1 API Account and Access",
+          "content": "To use our API, you must request access and create an API account. By requesting access, you represent and warrant that:\n\n- You have authority to request access (including on behalf of an organization).\n- You will provide accurate and complete information required for API access, including project details and organization information.\n- You will maintain the accuracy of all provided information.\n\nYou must request API access by emailing our support team with your project details. Upon approval, you will receive an API key for authentication. You must not share your API key or account credentials with anyone else. We are not liable for unauthorized actions or losses resulting from shared credentials."
+        },
+        {
+          "title": "3.2 API Usage and Termination Policy",
+          "content": "API access begins when you receive your API key and continues as long as you comply with these terms.\n\nAPI access is granted on a non-exclusive basis and may be revoked at our discretion if you breach these terms. You may stop using the API at any time by ceasing API requests. We may suspend or terminate your API access immediately, without notice, for violations of these terms or for reasons such as security concerns or system abuse. Upon termination, your access to the API and related data will cease, and you are responsible for retaining any necessary data prior to termination."
+        },
+        {
+          "title": "3.3 Notification Policy",
+          "content": "For API-related requests, such as access changes or support inquiries, use your API account portal or email our support team. We will communicate API updates, changes, or issues via your API account portal or the email address provided during registration."
+        },
+        {
+          "title": "3.4 API Usage Limits and Fees",
+          "content": "API usage may be subject to rate limits and fees as outlined on our website. Usage limits are determined based on your organization’s plan and may be updated periodically. You agree to adhere to these limits and pay any applicable fees for exceeding them. Fees are billed in U.S. dollars and may be charged monthly or based on usage, as specified during API access approval."
+        },
+        {
+          "title": "3.5 API Key Management Policy",
+          "content": "Your API key is used to authenticate requests to our services. Keep your API key secure and do not share it publicly. You may regenerate your API key through your API account portal if needed. We are not responsible for unauthorized access resulting from compromised keys unless caused by our error. Notify our support team immediately if you suspect your API key has been compromised."
+        },
+        {
+          "title": "3.6 Third-Party Integration Policy",
+          "content": "Our API may integrate with third-party services for enhanced functionality, such as payment processing or messaging. These integrations are subject to the respective third-party terms, which you agree to comply with when using our API. We are not responsible for third-party service performance or changes to their terms."
+        },
+        {
+          "title": "3.7 Acceptable Use Policy",
+          "content": "You must use the API in accordance with our Acceptable Use Policy, available on our website. This includes not using the API for illegal activities, reverse-engineering our services, or exceeding usage limits. You are responsible for ensuring all users of your API key comply with this policy."
+        },
+        {
+          "title": "3.8 Intellectual Property Rights",
+          "content": "We retain all rights, title, and interest in our API and related services, including intellectual property. You are granted a limited, non-exclusive, non-transferable license to use the API for your organization’s purposes, subject to these terms. You must not reverse-engineer, decompile, or derive source code from our API. Any feedback you provide about the API may be used by us without restriction."
+        },
+        {
+          "title": "3.9 Monitoring and Enforcement",
+          "content": "We may monitor API usage to ensure compliance with these terms. We reserve the right to:\n\n- Suspend or terminate access if your usage violates these terms or our Acceptable Use Policy.\n- Disclose information to third parties if required to address legal claims related to your API usage.\n- Take legal action for unauthorized API use.\n\nYou waive any claims against us arising from actions taken to enforce these terms or cooperate with legal authorities."
+        }
+      ]
+    },
+    {
+      "title": "4. API User Responsibilities",
+      "subsections": [
+        {
+          "title": "4.1 Responsibilities of API Users",
+          "subsections": [
+            {
+              "title": "4.1.1 API User Responsibilities",
+              "content": "API users must comply with the following:\n\n- Manage and secure API key access to prevent unauthorized use.\n- Ensure all users of your API key adhere to these terms and our Acceptable Use Policy.\n- Maintain the security of your systems to prevent unauthorized access to the API.\n- Use strong, confidential passwords for your API account and not share them with third parties.\n- Use the API only for legitimate business purposes related to our platform, not for personal use or to develop competing services.\n- Comply with all applicable laws, including data protection regulations."
+            },
+            {
+              "title": "4.1.2 Organization Administrator Responsibilities",
+              "content": "If you are an organization administrator managing API access, you must:\n\n- Follow our instructions and policies for API usage.\n- Obtain necessary permissions to use and share data via the API.\n- Ensure all authorized users comply with these terms and our Acceptable Use Policy.\n- Secure API credentials and report any suspected breaches to our support team immediately."
+            }
+          ]
+        },
+        {
+          "title": "4.2 API Request Data",
+          "content": "You may submit data through API requests, such as user or transaction information. You are responsible for:\n\n- The accuracy, quality, and legality of all data submitted via the API.\n- Ensuring you have the necessary rights, consents, and permissions to use and share this data.\n- Complying with all applicable laws regarding data usage.\n- Ensuring data is free from viruses or malicious code."
+        },
+        {
+          "title": "4.3 API Response Data",
+          "content": "Data returned by the API must be handled responsibly. You represent and warrant that:\n\n- You have the right to use API response data for your organization’s purposes.\n- Your use of API response data will not infringe any intellectual property, privacy, or other rights.\n- You will comply with all applicable laws when using API response data.\n- You are solely responsible for the legality and accuracy of how you use API response data."
+        }
+      ]
+    },
+    {
+      "title": "5. API Services",
+      "content": "Our API enables integration with our platform for churches and organizations. To request access, email our support team with your project details. Access is granted only to organizations using or transitioning to our services. The API includes endpoints for:\n\n- Accounts\n- Emails\n- Organization Owners\n- Organizations\n- Payment Categories\n- Transactions\n\nFull documentation is available upon access approval via our API portal. API usage is subject to these terms and our Acceptable Use Policy. The API is provided 'as is' without warranties, and we may modify, suspend, or terminate access at any time without notice."
+    }
+  ]
+}

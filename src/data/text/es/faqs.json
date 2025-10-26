@@ -1,0 +1,94 @@
+{
+  "lastUpdated": "Última actualización: 15 de octubre de 2025",
+  "sections": [
+    {
+      "title": "1. Introducción",
+      "faqs": [
+        {
+          "question": "¿Qué es el Portal para Desarrolladores de API?",
+          "answer": "Nuestro Portal para Desarrolladores de API proporciona herramientas y servicios para que iglesias, ministerios y organizaciones se integren con nuestra plataforma, mejorando las funcionalidades de donación y compromiso. El portal apoya la construcción, prueba y gestión de integraciones de API, incluyendo puntos finales para cuentas, correos electrónicos, organizaciones, categorías de pago y transacciones."
+        },
+        {
+          "question": "¿Cómo se actualizan los Términos de la API?",
+          "answer": "Los Términos de la API pueden actualizarse periódicamente. Los términos revisados se publicarán en nuestro sitio web, y el uso continuado de la API implica la aceptación de los términos actualizados. Los cambios significativos se comunicarán a través del portal de la cuenta de API o la dirección de correo electrónico registrada."
+        }
+      ]
+    },
+    {
+      "title": "2. Sobre Nuestros Servicios de API",
+      "faqs": [
+        {
+          "question": "¿Cuáles son los principales servicios de API ofrecidos?",
+          "answer": "Nuestra plataforma ofrece APIs para cuentas (gestión de usuarios y organizaciones), correos electrónicos (notificaciones y comunicaciones), propietarios de organizaciones (detalles de administradores), organizaciones (acceso y actualización de datos), categorías de pago (tipos de donaciones) y transacciones (procesamiento y recuperación). Estas APIs mejoran la integración con nuestros servicios. La documentación completa está disponible tras la aprobación de acceso."
+        },
+        {
+          "question": "¿Cómo se modifican las funciones de la API?",
+          "answer": "Nos reservamos el derecho, a nuestra sola discreción, de actualizar, modificar, agregar, eliminar o mejorar los puntos finales o funciones de la API. Estos cambios buscan mejorar la funcionalidad o la seguridad. Los cambios significativos pueden comunicarse a los usuarios con antelación a través del portal de la cuenta de API."
+        }
+      ]
+    },
+    {
+      "title": "3. Cuenta y Uso de la API",
+      "faqs": [
+        {
+          "question": "¿Qué información se requiere para acceder a la API?",
+          "answer": "Para acceder a la API, debes proporcionar información precisa, incluyendo tu nombre, detalles de la organización y descripción del proyecto, a través de un correo electrónico a nuestro equipo de soporte. Tras la aprobación, recibirás una clave de API para la autenticación. Para APIs relacionadas con pagos, puede requerirse verificación adicional (por ejemplo, propiedad de la organización) para cumplir con las regulaciones."
+        },
+        {
+          "question": "¿Cómo se gestiona la seguridad de la clave de API?",
+          "answer": "Tú eres responsable de asegurar tu clave de API. No la compartas públicamente y usa contraseñas fuertes y confidenciales para tu cuenta de API. No somos responsables por acciones no autorizadas o pérdidas derivadas de claves compartidas. Si sospechas de un compromiso, contacta a nuestro equipo de soporte de inmediato."
+        },
+        {
+          "question": "¿Cómo puedo terminar el acceso a la API?",
+          "answer": "Puedes dejar de usar la API en cualquier momento al cesar las solicitudes de API. Para terminar el acceso formalmente, notifica a nuestro equipo de soporte a través del portal de la cuenta de API o por correo electrónico. Al terminar, el acceso a la API y los datos relacionados cesará de inmediato."
+        },
+        {
+          "question": "¿Cómo funcionan las APIs relacionadas con pagos?",
+          "answer": "Nuestras APIs relacionadas con pagos, como las de transacciones y categorías de pago, soportan el procesamiento a través de proveedores de terceros como Stripe, sujetas a sus términos. Las llamadas a la API pueden incurrir en tarifas basadas en el uso, y los fondos procesados se transfieren a tu cuenta designada después de deducir las tarifas, generalmente dentro de 1-2 días hábiles para pagos con tarjeta o hasta una semana para ACH."
+        },
+        {
+          "question": "¿Qué debo saber sobre el uso de las APIs de correo electrónico?",
+          "answer": "Las APIs de correo electrónico, usadas para notificaciones, se proporcionan a través de un servicio de terceros como Twilio, sujeto a sus Términos de Servicio. Debes obtener el consentimiento de los contactos y cumplir con las leyes de protección de datos al usar las APIs de correo electrónico."
+        },
+        {
+          "question": "¿Qué es la Política de Uso Aceptable para las APIs?",
+          "answer": "La Política de Uso Aceptable describe las reglas para el uso de la API, prohibiendo actividades ilegales, ingeniería inversa o exceder los límites de uso. Revisa la política en nuestro sitio web. Todos los usuarios de la API deben cumplir con esta política."
+        }
+      ]
+    },
+    {
+      "title": "4. Tarifas y Límites de Uso de la API",
+      "faqs": [
+        {
+          "question": "¿Cómo se facturan las tarifas de la API?",
+          "answer": "El uso de la API puede incurrir en tarifas basadas en límites de tasa o volúmenes de transacciones, según se detalla en nuestro sitio web. Las tarifas son en USD y se facturan mensualmente o según el uso, dependiendo de tu plan. Los detalles se proporcionan durante la aprobación de acceso a la API."
+        },
+        {
+          "question": "¿Existen límites de uso para la API?",
+          "answer": "Sí, el uso de la API está sujeto a límites de tasa basados en el plan de tu organización. Exceder los límites puede incurrir en tarifas adicionales. Puedes monitorear el uso y los límites a través del portal de la cuenta de API."
+        },
+        {
+          "question": "¿Qué pasa si hay un problema con las transacciones de la API?",
+          "answer": "Para problemas como transacciones de API fallidas, contacta a nuestro equipo de soporte. Podemos pausar las transacciones para prevención de fraudes o verificaciones de cumplimiento. Eres responsable de garantizar la precisión de los datos de las transacciones para evitar errores."
+        }
+      ]
+    },
+    {
+      "title": "5. Propiedad Intelectual y Datos",
+      "faqs": [
+        {
+          "question": "¿Cuáles son los derechos respecto a los servicios de la API?",
+          "answer": "Retenemos todos los derechos de propiedad intelectual sobre la API y los servicios relacionados. Se te otorga una licencia limitada, no exclusiva y no transferible para usar la API para los propósitos de tu organización, sujeta a estos términos."
+        },
+        {
+          "question": "¿Quién es responsable de los datos enviados a través de la API?",
+          "answer": "Eres responsable de la legalidad, precisión y adecuación de todos los datos enviados a través de solicitudes de API, como datos de usuarios o transacciones. Asegúrate de tener los consentimientos necesarios y cumplir con las leyes. No revisamos los datos enviados."
+        },
+        {
+          "question": "¿Cómo se usan los datos de respuesta de la API?",
+          "answer": "Podemos usar datos de respuesta de la API anonimizados para tendencias de la industria, análisis estadístico o mejora del servicio. Los datos de usuarios u organizaciones individuales no serán divulgados."
+        }
+      ]
+    }
+  ]
+}

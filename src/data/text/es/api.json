@@ -1,0 +1,46 @@
+{
+  "title": "Portal de Desarrolladores API",
+  "subtitle": "Construye, prueba y gestiona tus integraciones API",
+  "tabs": {
+    "overview": "Resumen",
+    "documentation": "Documentación",
+    "testing": "Pruebas",
+    "monitoring": "Monitoreo",
+    "settings": "Configuración"
+  },
+  "stats": {
+    "callsToday": "Llamadas API Hoy",
+    "successRate": "Tasa de Éxito",
+    "uptime": "Tiempo Activo",
+    "responseTime": "Tiempo Respuesta Promedio",
+    "activeUsers": "Usuarios Activos",
+    "dataPoints": "Puntos de Datos"
+  },
+  "apis": [],
+  "testing": {
+    "title": "Probar Endpoint API",
+    "tryButton": "Enviar Solicitud",
+    "clearButton": "Limpiar",
+    "response": "Respuesta",
+    "loading": "Probando...",
+    "parameters": "Parámetros",
+    "headers": "Encabezados",
+    "body": "Cuerpo de Solicitud"
+  },
+  "quickActions": {
+    "documentation": "Documentación",
+    "settings": "Configuración",
+    "history": "Historial",
+    "examples": "Ejemplos",
+    "support": "Soporte",
+    "status": "Estado"
+  },
+  "apiKey": {
+    "title": "Gestión de Claves API",
+    "description": "Usa esta clave para autenticar tus solicitudes API. Mantenla segura y nunca la compartas públicamente.",
+    "regenerate": "Regenerar",
+    "show": "Mostrar Clave",
+    "hide": "Ocultar Clave",
+    "copied": "¡Copiado!"
+  }
+}

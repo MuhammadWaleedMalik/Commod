@@ -1,0 +1,84 @@
+{
+  "lastUpdated": "Última actualización: 15 de octubre de 2025",
+  "sections": [
+    {
+      "title": "1. Introducción",
+      "content": "Bienvenido a nuestro Portal para Desarrolladores de API. Nuestra plataforma ofrece APIs para mejorar las donaciones y el compromiso para iglesias, ministerios y organizaciones. Estos Términos de API describen las condiciones para acceder y utilizar nuestros servicios de API. Podemos actualizar estos términos periódicamente, y la versión más reciente estará disponible en nuestro sitio web. El uso continuado de la API implica la aceptación de los términos revisados."
+    },
+    {
+      "title": "2. Nuestros Servicios de API",
+      "content": "Nuestros servicios de API permiten a los desarrolladores integrarse con nuestra plataforma para una funcionalidad mejorada. Las APIs disponibles incluyen:\n\n- Cuentas: Gestionar cuentas de usuarios y organizaciones.\n- Correos electrónicos: Manejar notificaciones y comunicaciones por correo electrónico.\n- Propietarios de organizaciones: Gestionar detalles de los administradores de organizaciones.\n- Organizaciones: Acceder y actualizar datos de organizaciones.\n- Categorías de pago: Organizar tipos de donaciones y pagos.\n- Transacciones: Procesar y recuperar detalles de transacciones.\n\nNos reservamos el derecho de modificar, mejorar o descontinuar los puntos finales o funciones de la API a nuestra discreción."
+    },
+    {
+      "title": "3. Términos Generales",
+      "subsections": [
+        {
+          "title": "3.1 Cuenta y Acceso a la API",
+          "content": "Para usar nuestra API, debes solicitar acceso y crear una cuenta de API. Al solicitar acceso, declaras y garantizas que:\n\n- Tienes autoridad para solicitar acceso (incluso en nombre de una organización).\n- Proporcionarás información precisa y completa necesaria para el acceso a la API, incluyendo detalles del proyecto e información de la organización.\n- Mantendrás la precisión de toda la información proporcionada.\n\nDebes solicitar acceso a la API enviando un correo electrónico a nuestro equipo de soporte con los detalles de tu proyecto. Tras la aprobación, recibirás una clave de API para la autenticación. No debes compartir tu clave de API ni las credenciales de la cuenta con nadie más. No somos responsables por acciones no autorizadas o pérdidas derivadas de credenciales compartidas."
+        },
+        {
+          "title": "3.2 Política de Uso y Terminación de la API",
+          "content": "El acceso a la API comienza cuando recibes tu clave de API y continúa mientras cumplas con estos términos.\n\nEl acceso a la API se otorga de manera no exclusiva y puede ser revocado a nuestra discreción si incumples estos términos. Puedes dejar de usar la API en cualquier momento al cesar las solicitudes de API. Podemos suspender o terminar tu acceso a la API de inmediato, sin previo aviso, por violaciones de estos términos o por razones como preocupaciones de seguridad o abuso del sistema. Al terminar, tu acceso a la API y los datos relacionados cesarán, y eres responsable de retener los datos necesarios antes de la terminación."
+        },
+        {
+          "title": "3.3 Política de Notificación",
+          "content": "Para solicitudes relacionadas con la API, como cambios de acceso o consultas de soporte, utiliza tu portal de cuenta de API o envía un correo electrónico a nuestro equipo de soporte. Comunicaremos actualizaciones, cambios o problemas de la API a través de tu portal de cuenta de API o la dirección de correo electrónico proporcionada durante el registro."
+        },
+        {
+          "title": "3.4 Límites de Uso y Tarifas de la API",
+          "content": "El uso de la API puede estar sujeto a límites de tasa y tarifas según se detalla en nuestro sitio web. Los límites de uso se determinan según el plan de tu organización y pueden actualizarse periódicamente. Aceptas cumplir con estos límites y pagar las tarifas aplicables por excederlos. Las tarifas se facturan en dólares estadounidenses y pueden cobrarse mensualmente o según el uso, como se especifica durante la aprobación de acceso a la API."
+        },
+        {
+          "title": "3.5 Política de Gestión de Claves de API",
+          "content": "Tu clave de API se utiliza para autenticar solicitudes a nuestros servicios. Mantén tu clave de API segura y no la compartas públicamente. Puedes regenerar tu clave de API a través de tu portal de cuenta de API si es necesario. No somos responsables por accesos no autorizados derivados de claves comprometidas, salvo que sean causados por nuestro error. Notifica a nuestro equipo de soporte de inmediato si sospechas que tu clave de API ha sido comprometida."
+        },
+        {
+          "title": "3.6 Política de Integración con Terceros",
+          "content": "Nuestra API puede integrarse con servicios de terceros para una funcionalidad mejorada, como procesamiento de pagos o mensajería. Estas integraciones están sujetas a los términos de los terceros respectivos, los cuales aceptas cumplir al usar nuestra API. No somos responsables por el rendimiento de los servicios de terceros o los cambios en sus términos."
+        },
+        {
+          "title": "3.7 Política de Uso Aceptable",
+          "content": "Debes usar la API de acuerdo con nuestra Política de Uso Aceptable, disponible en nuestro sitio web. Esto incluye no usar la API para actividades ilegales, realizar ingeniería inversa de nuestros servicios o exceder los límites de uso. Eres responsable de asegurar que todos los usuarios de tu clave de API cumplan con esta política."
+        },
+        {
+          "title": "3.8 Derechos de Propiedad Intelectual",
+          "content": "Retenemos todos los derechos, títulos e intereses en nuestra API y servicios relacionados, incluida la propiedad intelectual. Se te otorga una licencia limitada, no exclusiva y no transferible para usar la API para los propósitos de tu organización, sujeta a estos términos. No debes realizar ingeniería inversa, descompilar ni derivar el código fuente de nuestra API. Cualquier retroalimentación que proporciones sobre la API puede ser utilizada por nosotros sin restricciones."
+        },
+        {
+          "title": "3.9 Monitoreo y Cumplimiento",
+          "content": "Podemos monitorear el uso de la API para garantizar el cumplimiento de estos términos. Nos reservamos el derecho de:\n\n- Suspender o terminar el acceso si tu uso viola estos términos o nuestra Política de Uso Aceptable.\n- Divulgar información a terceros si es necesario para abordar reclamaciones legales relacionadas con tu uso de la API.\n- Tomar medidas legales por el uso no autorizado de la API.\n\nRenuncias a cualquier reclamación contra nosotros derivada de las acciones tomadas para hacer cumplir estos términos o cooperar con las autoridades legales."
+        }
+      ]
+    },
+    {
+      "title": "4. Responsabilidades del Usuario de la API",
+      "subsections": [
+        {
+          "title": "4.1 Responsabilidades de los Usuarios de la API",
+          "subsections": [
+            {
+              "title": "4.1.1 Responsabilidades de los Usuarios de la API",
+              "content": "Los usuarios de la API deben cumplir con lo siguiente:\n\n- Gestionar y proteger el acceso a la clave de API para prevenir el uso no autorizado.\n- Asegurar que todos los usuarios de tu clave de API cumplan con estos términos y nuestra Política de Uso Aceptable.\n- Mantener la seguridad de tus sistemas para prevenir el acceso no autorizado a la API.\n- Usar contraseñas fuertes y confidenciales para tu cuenta de API y no compartirlas con terceros.\n- Usar la API solo para propósitos comerciales legítimos relacionados con nuestra plataforma, no para uso personal ni para desarrollar servicios competidores.\n- Cumplir con todas las leyes aplicables, incluidas las regulaciones de protección de datos."
+            },
+            {
+              "title": "4.1.2 Responsabilidades del Administrador de la Organización",
+              "content": "Si eres un administrador de organización que gestiona el acceso a la API, debes:\n\n- Seguir nuestras instrucciones y políticas para el uso de la API.\n- Obtener los permisos necesarios para usar y compartir datos a través de la API.\n- Asegurar que todos los usuarios autorizados cumplan con estos términos y nuestra Política de Uso Aceptable.\n- Proteger las credenciales de la API y reportar cualquier sospecha de violación a nuestro equipo de soporte de inmediato."
+            }
+          ]
+        },
+        {
+          "title": "4.2 Datos de Solicitud de API",
+          "content": "Puedes enviar datos a través de solicitudes de API, como información de usuarios o transacciones. Eres responsable de:\n\n- La precisión, calidad y legalidad de todos los datos enviados a través de la API.\n- Asegurar que tienes los derechos, consentimientos y permisos necesarios para usar y compartir estos datos.\n- Cumplir con todas las leyes aplicables respecto al uso de datos.\n- Asegurar que los datos estén libres de virus o código malicioso."
+        },
+        {
+          "title": "4.3 Datos de Respuesta de API",
+          "content": "Los datos devueltos por la API deben manejarse de manera responsable. Declaras y garantizas que:\n\n- Tienes derecho a usar los datos de respuesta de la API para los propósitos de tu organización.\n- El uso de los datos de respuesta de la API no infringirá ninguna propiedad intelectual, privacidad u otros derechos.\n- Cumplirás con todas las leyes aplicables al usar los datos de respuesta de la API.\n- Eres el único responsable de la legalidad y precisión de cómo usas los datos de respuesta de la API."
+        }
+      ]
+    },
+    {
+      "title": "5. Servicios de API",
+      "content": "Nuestra API permite la integración con nuestra plataforma para iglesias y organizaciones. Para solicitar acceso, envía un correo electrónico a nuestro equipo de soporte con los detalles de tu proyecto. El acceso se otorga solo a organizaciones que utilicen o estén migrando a nuestros servicios. La API incluye puntos finales para:\n\n- Cuentas\n- Correos electrónicos\n- Propietarios de organizaciones\n- Organizaciones\n- Categorías de pago\n- Transacciones\n\nLa documentación completa está disponible tras la aprobación de acceso a través de nuestro portal de API. El uso de la API está sujeto a estos términos y nuestra Política de Uso Aceptable. La API se proporciona 'tal cual' sin garantías, y podemos modificar, suspender o terminar el acceso en cualquier momento sin previo aviso."
+    }
+  ]
+}

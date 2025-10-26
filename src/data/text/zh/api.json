@@ -1,0 +1,46 @@
+{
+  "title": "API 开发者门户",
+  "subtitle": "构建、测试和管理您的 API 集成",
+  "tabs": {
+    "overview": "概览",
+    "documentation": "文档",
+    "testing": "测试",
+    "monitoring": "监控",
+    "settings": "设置"
+  },
+  "stats": {
+    "callsToday": "今日 API 调用",
+    "successRate": "成功率",
+    "uptime": "运行时间",
+    "responseTime": "平均响应时间",
+    "activeUsers": "活跃用户",
+    "dataPoints": "数据点"
+  },
+  "apis": [],
+  "testing": {
+    "title": "测试 API 端点",
+    "tryButton": "发送请求",
+    "clearButton": "清除",
+    "response": "响应",
+    "loading": "测试中...",
+    "parameters": "参数",
+    "headers": "请求头",
+    "body": "请求体"
+  },
+  "quickActions": {
+    "documentation": "文档",
+    "settings": "设置",
+    "history": "历史",
+    "examples": "示例",
+    "support": "支持",
+    "status": "状态"
+  },
+  "apiKey": {
+    "title": "API 密钥管理",
+    "description": "使用此密钥进行 API 请求身份验证。请妥善保管，切勿公开分享。",
+    "regenerate": "重新生成",
+    "show": "显示密钥",
+    "hide": "隐藏密钥",
+    "copied": "已复制！"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "title": "API 開発者ポータル",
+  "subtitle": "API 統合の構築、テスト、管理",
+  "tabs": {
+    "overview": "概要",
+    "documentation": "ドキュメント",
+    "testing": "テスト",
+    "monitoring": "モニタリング",
+    "settings": "設定"
+  },
+  "stats": {
+    "callsToday": "本日のAPIコール",
+    "successRate": "成功率",
+    "uptime": "稼働時間",
+    "responseTime": "平均応答時間",
+    "activeUsers": "アクティブユーザー",
+    "dataPoints": "データポイント"
+  },
+  "apis": [],
+  "testing": {
+    "title": "APIエンドポイントのテスト",
+    "tryButton": "リクエスト送信",
+    "clearButton": "クリア",
+    "response": "レスポンス",
+    "loading": "テスト中...",
+    "parameters": "パラメータ",
+    "headers": "ヘッダー",
+    "body": "リクエストボディ"
+  },
+  "quickActions": {
+    "documentation": "ドキュメント",
+    "settings": "設定",
+    "history": "履歴",
+    "examples": "例",
+    "support": "サポート",
+    "status": "ステータス"
+  },
+  "apiKey": {
+    "title": "APIキー管理",
+    "description": "このキーを使用してAPIリクエストを認証します。安全に保管し、公開しないでください。",
+    "regenerate": "再生成",
+    "show": "キーを表示",
+    "hide": "キーを非表示",
+    "copied": "コピーしました！"
+  }
+}

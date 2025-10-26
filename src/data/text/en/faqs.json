@@ -1,0 +1,94 @@
+{
+  "lastUpdated": "Last Updated: October 15, 2025",
+  "sections": [
+    {
+      "title": "1. Introduction",
+      "faqs": [
+        {
+          "question": "What is the API Developer Portal?",
+          "answer": "Our API Developer Portal provides tools and services for churches, ministries, and organizations to integrate with our platform, enhancing donation and engagement functionalities. The portal supports building, testing, and managing API integrations, including endpoints for accounts, emails, organizations, payment categories, and transactions."
+        },
+        {
+          "question": "How are the API Terms updated?",
+          "answer": "The API Terms may be updated periodically. Revised terms will be posted on our website, and continued use of the API constitutes acceptance of the updated terms. Significant changes will be communicated via the API account portal or the registered email address."
+        }
+      ]
+    },
+    {
+      "title": "2. About Our API Services",
+      "faqs": [
+        {
+          "question": "What are the main API services offered?",
+          "answer": "Our platform offers APIs for accounts (user and organization management), emails (notifications and communications), organization owners (administrator details), organizations (data access and updates), payment categories (donation types), and transactions (processing and retrieval). These APIs enhance integration with our services. Full documentation is available upon access approval."
+        },
+        {
+          "question": "How are API features modified?",
+          "answer": "We reserve the right, at our sole discretion, to upgrade, modify, add, remove, or improve API endpoints or features. These changes aim to enhance functionality or security. Significant changes may be communicated to users in advance via the API account portal."
+        }
+      ]
+    },
+    {
+      "title": "3. API Account and Usage",
+      "faqs": [
+        {
+          "question": "What information is required to access the API?",
+          "answer": "To access the API, you must provide accurate information, including your name, organization details, and project description, via email to our support team. Upon approval, you receive an API key for authentication. For payment-related APIs, additional verification (e.g., organization ownership) may be required to comply with regulations."
+        },
+        {
+          "question": "How is API key security managed?",
+          "answer": "You are responsible for securing your API key. Do not share it publicly and use strong, confidential passwords for your API account. We are not liable for unauthorized actions or losses from shared keys. If you suspect a compromise, contact our support team immediately."
+        },
+        {
+          "question": "How can I terminate API access?",
+          "answer": "You may stop using the API at any time by ceasing API requests. To formally terminate access, notify our support team via the API account portal or email. Upon termination, access to the API and related data will end immediately."
+        },
+        {
+          "question": "How do payment-related APIs work?",
+          "answer": "Our payment-related APIs, such as those for transactions and payment categories, support processing via third-party providers like Stripe, subject to their terms. API calls may incur usage-based fees, and processed funds are transferred to your designated account after deducting fees, typically within 1-2 banking days for card payments or up to a week for ACH."
+        },
+        {
+          "question": "What should I know about using email APIs?",
+          "answer": "Email APIs, used for notifications, are provided through a third-party service like Twilio, subject to their Terms of Service. You must obtain consent from contacts and comply with data protection laws when using email APIs."
+        },
+        {
+          "question": "What is the Acceptable Use Policy for APIs?",
+          "answer": "The Acceptable Use Policy outlines rules for API usage, prohibiting illegal activities, reverse-engineering, or exceeding usage limits. Review the policy on our website. All API users must comply with this policy."
+        }
+      ]
+    },
+    {
+      "title": "4. API Fees and Usage Limits",
+      "faqs": [
+        {
+          "question": "How are API fees billed?",
+          "answer": "API usage may incur fees based on rate limits or transaction volumes, as outlined on our website. Fees are in USD and billed monthly or per usage, depending on your plan. Details are provided during API access approval."
+        },
+        {
+          "question": "Are there usage limits for the API?",
+          "answer": "Yes, API usage is subject to rate limits based on your organization’s plan. Exceeding limits may incur additional fees. You can monitor usage and limits through the API account portal."
+        },
+        {
+          "question": "What happens if there’s an issue with API transactions?",
+          "answer": "For issues like failed API transactions, contact our support team. We may pause transactions for fraud prevention or compliance checks. You’re responsible for ensuring transaction data accuracy to avoid errors."
+        }
+      ]
+    },
+    {
+      "title": "5. Intellectual Property and Data",
+      "faqs": [
+        {
+          "question": "What are the rights regarding API services?",
+          "answer": "We retain all intellectual property rights to the API and related services. You are granted a limited, non-exclusive, non-transferable license to use the API for your organization’s purposes, subject to these terms."
+        },
+        {
+          "question": "Who is responsible for data submitted via the API?",
+          "answer": "You are responsible for the legality, accuracy, and appropriateness of all data submitted via API requests, such as user or transaction data. Ensure you have necessary consents and comply with laws. We do not review submitted data."
+        },
+        {
+          "question": "How is API response data used?",
+          "answer": "We may use de-identified API response data for industry trends, statistical analysis, or service improvement. Individual user or organization data will not be disclosed."
+        }
+      ]
+    }
+  ]
+}

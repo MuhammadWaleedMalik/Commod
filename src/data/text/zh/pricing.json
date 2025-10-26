@@ -1,0 +1,80 @@
+{
+  "hero": {
+    "title": "选择您的API方案",
+    "subtitle": "通过{website.name}选择定价方案，集成我们的API，让您的平台拥有强大的数据与自动化功能。"
+  },
+  "pricing": {
+    "title": "API定价方案",
+    "description": "在{website.name}上探索灵活的API定价方案。\n选择适合您业务规模的计划。\n订阅后立即收到电子邮件确认。\n立即开始构建更智能的应用程序。",
+    "plans": [
+      {
+        "id": 1,
+        "name": "基础API方案",
+        "price": "$29/月",
+        "features": [
+          "每月最多10,000次API请求",
+          "标准API访问",
+          "电子邮件支持",
+          "基础分析"
+        ],
+        "buttonText": "选择基础API方案"
+      },
+      {
+        "id": 2,
+        "name": "专业API方案",
+        "price": "$99/月",
+        "features": [
+          "每月最多100,000次API请求",
+          "优先API访问",
+          "高级分析仪表板",
+          "24/7电子邮件与聊天支持"
+        ],
+        "buttonText": "选择专业API方案"
+      },
+      {
+        "id": 3,
+        "name": "高级API方案",
+        "price": "$199/月",
+        "features": [
+          "无限API请求",
+          "专用端点访问",
+          "自定义集成",
+          "高级支持与客户经理"
+        ],
+        "buttonText": "选择高级API方案"
+      }
+    ],
+    "form": {
+      "title": "订阅API方案",
+      "subtitle": "通过{website.name}完成以下表单以订阅方案。激活后您将收到电子邮件确认。",
+      "fields": {
+        "companyName": "公司名称",
+        "plan": "API定价方案",
+        "submit": "立即订阅"
+      }
+    }
+  },
+  "benefits": {
+    "title": "为什么选择{website.name}的API？",
+    "items": [
+      {
+        "id": 1,
+        "title": "安全的API访问",
+        "description": "使用{website.name}加密的API端点安全连接。\n所有通信均受保护。\n您的数据保持机密。",
+        "icon": "shield"
+      },
+      {
+        "id": 2,
+        "title": "可扩展性能",
+        "description": "我们的API为速度和可扩展性而设计。\n高效处理高流量。\n使用{website.name}无限增长。",
+        "icon": "rocket"
+      },
+      {
+        "id": 3,
+        "title": "开发者友好集成",
+        "description": "只需几行代码即可轻松集成我们的API。\n访问实时数据。\n使用{website.name}即时增强您的应用程序。",
+        "icon": "code"
+      }
+    ]
+  }
+}
